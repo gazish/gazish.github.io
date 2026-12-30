@@ -24,7 +24,7 @@ const BANNED = [
   'unlock', 'empower', 'holistic', 'tapestry', 'deep dive', 'state-of-the-art', 'best-in-class',
 ];
 const TEXT_EXT = new Set(['.html', '.md', '.txt', '.js', '.mjs', '.css', '.py', '.sql', '.json', '.xml', '.yml']);
-const files = walk().filter((f) => TEXT_EXT.has(extname(f)) && !rel(f).startsWith('projects/online-retail-analytics/data/'));
+const files = walk().filter((f) => TEXT_EXT.has(extname(f)));
 files.push(join(ROOT, '.github/workflows/deploy.yml'));
 for (const f of files) {
   if (!existsSync(f)) continue;

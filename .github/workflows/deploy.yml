@@ -27,9 +27,6 @@ jobs:
       - name: Check content, links and structure
         run: node scripts/check.mjs
 
-      - name: Test the decision tool maths
-        run: node --test projects/decision-analysis-tool/mcda.test.mjs
-
       - name: Collect the files to publish
         # Only tracked files, minus repository tooling and notes.
         run: |

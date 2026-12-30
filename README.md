@@ -60,15 +60,6 @@ missing titles, descriptions or canonical links, pages without exactly one
 To add a page: copy an existing page, change the `<title>`, the meta
 description, the canonical link and the content, then run the three scripts.
 
-## Projects with code
-
-- `projects/online-retail-analytics/`: SQL (DuckDB) and Python pipeline on the
-  public UCI Online Retail II dataset, plus the dashboard page. See its
-  [README](projects/online-retail-analytics/README.md) to rerun it.
-- `projects/decision-analysis-tool/`: the MCDA tool. The maths is in
-  `mcda.js`, tested with `node --test projects/decision-analysis-tool/mcda.test.mjs`.
-  See its [README](projects/decision-analysis-tool/README.md).
-
 ## Structure
 
 ```
@@ -76,7 +67,7 @@ index.html                 home
 projects/                  project index and one folder per project
 experience/ skills/ about/ contact/
 404.html
-assets/css, assets/js      styles, theme toggle, shared chart helpers
+assets/css, assets/js      styles, theme toggle
 assets/fonts               Schibsted Grotesk (SIL Open Font License)
 assets/img                 social card and icons
 llms.txt, robots.txt, sitemap.xml
